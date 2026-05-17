@@ -5,8 +5,7 @@
     android:versionName="3.0" >
 
     <uses-sdk
-        android:minSdkVersion="14"
-        android:targetSdkVersion="22" />
+        android:minSdkVersion="14" />
 
     <application
         android:allowBackup="true"

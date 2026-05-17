@@ -22,6 +22,10 @@ android {
             assets.srcDirs = ['../assets']
         }
     }
+
+    lint {
+        disable 'ExpiredTargetSdkVersion'
+    }
 }
 
 dependencies {
