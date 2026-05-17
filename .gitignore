@@ -6,3 +6,9 @@ publish
 jarlist.cache
 lint.xml
 pretty.py
+.gradle/
+.idea/
+build/
+app/build/
+.tmp_db/
+local.properties
