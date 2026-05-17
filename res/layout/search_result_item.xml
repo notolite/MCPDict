@@ -63,11 +63,6 @@
                 <TextView
                     style="@style/FontDetail"
                     android:id="@+id/text_mc"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    style="@style/FontDetail"
-                    android:id="@+id/text_mc_detail"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1" />

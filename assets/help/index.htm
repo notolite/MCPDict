@@ -36,12 +36,33 @@ function toggle(id) {
 <h1>目錄</h1>
 
 <ul>
+  <li><a href=#sec_fork_changes>版本說明</a>
   <li><a href=#sec_intro>程序簡介</a>
   <li><a href=#sec_data>數據來源</a>
   <li><a href=#sec_interface>界面介紹</a>
   <li><a href=#sec_example>查詢舉例</a>
   <li><a href=#sec_romanization>輸入及顯示方式</a>
 </ul>
+
+<a name=sec_fork_changes>
+<h1>版本說明</h1>
+
+<p>　　本版本爲苦芋頭基於原作者 Maigo 於 2016 年更新的最後版本所做的微調，修改內容如下：</p>
+
+<ul>
+  <li>音韻地位中的韻母現以平聲賅括上、去兩聲，例如「東董送」均記作「東」，再於末尾標明聲調，例如原先的「心通送一開」現顯示爲「心通東一開去」。入聲韻於此基礎上再以小字顯示對應的平聲韻，例如「屋<sub style="font-size: 75%; vertical-align: -0.15em;">東</sub>」。
+  <li>刪去了平水韻信息（如「去聲1送」），改爲廣韻反切上下字（如「蘇弄切」）。
+  <li>原 APP 使用的中古漢語拼音爲 Polyhedron 的拼音系統，現已過時，不建議初學者使用。本版本新增支持以下兩種拼音，可在設置中選擇：
+    <ul>
+      <li>切韻拼音：見<a href=https://phesoca.com/tupa/>此文</a>。
+      <li>白一平轉寫：見 W. H. Baxter &amp; L. Sagart, <i>Old Chinese: A New Reconstruction</i>, Oxford University Press, 2014.
+    </ul>
+    少數小韻存在轉換錯誤，例如「爸」字上聲讀法原 APP 分析爲戈韻，實際應爲歌韻。這種情況仍保留原先的音韻地位分析，且爲避免拼音與音韻地位不一致，拼音退回至 Polyhedron 拼音，並以方括號標出，例如「爸」顯示爲「[buax] (並果戈一合上)」。不過這種情況涉及的常用字極少。
+</ul>
+
+<p>　　本版本源代碼見 <a href=https://github.com/colescu/MCPDict>GitHub</a> 。</p>
+
+<p align=right><a href=#sec_contents>回頁首</a></p>
 
 <a name=sec_intro>
 <h1>程序簡介</h1>

@@ -129,6 +129,14 @@
 
     <string name="pref_key_favorite_delete_no_confirm_expiry">FAVORITE_DELETE_NO_CONFIRM_EXPIRY</string>
 
+    <string name="pref_key_middle_chinese_display">MIDDLE_CHINESE_DISPLAY</string>
+    <string name="pref_title_middle_chinese_display">中古漢語拼音系統</string>
+    <string-array name="pref_entries_middle_chinese_display">
+        <item>Polyhedron 拼音</item>
+        <item>切韻拼音</item>
+        <item>白一平轉寫</item>
+    </string-array>
+
     <string name="pref_key_mandarin_display">MANDARIN_DISPLAY</string>
     <string name="pref_title_mandarin_display">普通話顯示方式</string>
     <string-array name="pref_entries_mandarin_display">

@@ -234,14 +234,7 @@ public class SearchResultFragment extends ListFragment implements Masks {
         case MASK_UNICODE:
             return ((TextView) entry.findViewById(R.id.text_unicode)).getText().toString();
         case MASK_MC:
-            String[] readings = ((TextView) entry.findViewById(R.id.text_mc)).getText().toString().split("\n");
-            String[] details = ((TextView) entry.findViewById(R.id.text_mc_detail)).getText().toString().split("\n");
-            String text = "";
-            for (int i = 0; i < readings.length; i++) {
-                if (i > 0) text += "\n";
-                text += readings[i] + details[i];
-            }
-            return text;
+            return ((TextView) entry.findViewById(R.id.text_mc)).getText().toString();
         case MASK_PU:
             return ((TextView) entry.findViewById(R.id.text_pu)).getText().toString();
         case MASK_CT:

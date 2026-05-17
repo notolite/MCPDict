@@ -46,12 +46,16 @@ public class Orthography {
     }
 
     public static class MiddleChinese {
+        public static final int POLYHEDRON = 0;
+        public static final int QIEYUN = 1;
+        public static final int BAXTER = 2;
+
         private static Map<String, String> mapInitials = new HashMap<String, String>();
         private static Map<String, String> mapFinals = new HashMap<String, String>();
         private static Map<String, String> mapSjep = new HashMap<String, String>(); // 攝
         private static Map<String, String> mapTongx = new HashMap<String, String>();// 等
         private static Map<String, String> mapHo = new HashMap<String, String>();   // 呼
-        private static Map<Character, String> mapBiengSjyix = new HashMap<Character, String>();
+        public static Map<String, Map<String, String>> mapInfos = new HashMap<String, Map<String, String>>();
 
         public static String canonicalize(String s) {
             // Replace apostrophes with zeros to make SQLite FTS happy
@@ -59,11 +63,118 @@ public class Orthography {
         }
 
         public static String display(String s) {
-            // Restore apostrophes
-            return s.replace('0', '\'');
+            return display(s, QIEYUN);
+        }
+
+        public static String display(String s, int style) {
+            if (style == POLYHEDRON) {
+                return s.replace('0', '\'');
+            }
+
+            Analysis analysis = analyze(s);
+            if (analysis != null) {
+                Map<String, String> row = analysis.info();
+                String column = style == BAXTER ? "白一平拼音" : "切韻拼音";
+                if (row != null && row.containsKey(column)) {
+                    return row.get(column);
+                }
+            }
+            // Restore apostrophes and mark fallback to the original database form.
+            return "[" + s.replace('0', '\'') + "]";
         }
 
         public static String detail(String s) {
+            return analyze(s).detail();
+        }
+
+        private static class Analysis {
+            // 音韻地位
+            public final String mux;
+            public final String sjep;
+            public final String yonhGheh;
+            public final String yonhMiuk;
+            public final String dryungNriux;
+            public final String tongx;
+            public final String ho;
+            public final String sjeng;
+
+            public Analysis(String mux, String sjep, String yonhGheh, String yonhMiuk,
+                            String dryungNriux, String tongx, String ho, String sjeng) {
+                this.mux = mux;
+                this.sjep = sjep;
+                this.yonhGheh = yonhGheh;
+                this.yonhMiuk = yonhMiuk;
+                this.dryungNriux = dryungNriux;
+                this.tongx = tongx;
+                this.ho = ho;
+                this.sjeng = sjeng;
+            }
+
+            private String normalizeKey(String key) {
+                key = key.replace("谿", "溪");
+                if (key.length() >= 3 && key.charAt(2) == '元') {
+                    key = key.charAt(0) + "臻" + key.substring(2);
+                }
+                return key;
+            }
+
+            private String key(String ho, String dryungNriux) {
+                return normalizeKey(mux + sjep + yonhGheh + tongx + ho + dryungNriux + sjeng);
+            }
+
+            private Map<String, String> info(String ho, String dryungNriux) {
+                return mapInfos.get(key(ho, dryungNriux));
+            }
+
+            public Map<String, String> info() {
+                Map<String, String> row;
+
+                row = info(ho, dryungNriux);
+                if (row != null) return row;
+
+                row = info("", dryungNriux);
+                if (row != null) return row;
+
+                row = info(ho, "");
+                if (row != null) return row;
+
+                row = info("", "");
+                if (row != null) return row;
+
+                if (!dryungNriux.equals("")) return null;
+
+                row = inferDryungNriux(ho);
+                if (row != null) return row;
+
+                return inferDryungNriux("");
+            }
+
+            private Map<String, String> inferDryungNriux(String ho) {
+                Map<String, String> rowA = info(ho, "A");
+                Map<String, String> rowB = info(ho, "B");
+                if (rowA != null && rowB == null) return rowA;
+                if (rowA == null && rowB != null) return rowB;
+                return null;
+            }
+
+            public String detail() {
+                String detailYonh = sjeng.equals("入") ? yonhMiuk + "(" + yonhGheh + ")" : yonhGheh;
+                String pyanxChet = "";
+                Map<String, String> row = info();
+                if (row != null) {
+                    String zjangx = row.get("上字");
+                    String ghrax = row.get("下字");
+                    if (zjangx != null && ghrax != null &&
+                        !zjangx.equals("") && !ghrax.equals("")) {
+                        pyanxChet = " " + zjangx + ghrax + "切";
+                    }
+                }
+                return mux + sjep + detailYonh + dryungNriux + tongx + ho + sjeng + pyanxChet;
+            }
+        }
+
+        // Parses database MC pinyin in polyhedron format.
+        private static Analysis analyze(String s) {
             // Get tone first
             int tone = 0;
             switch (s.charAt(s.length() - 1)) {
@@ -162,12 +273,15 @@ public class Orthography {
             // Render details
             String mux = mapInitials.get(init);
             String sjep = mapSjep.get(fin);
-            char yonh = mapFinals.get(fin).charAt(fin.endsWith("d") ? 0 : tone);
+            String finalYonhs = mapFinals.get(fin);
+            String yonhGheh = finalYonhs.substring(0, 1);
+            String yonhMiuk = finalYonhs.length() < 4 ?
+                              finalYonhs.substring(0, 1) :
+                              finalYonhs.substring(tone, tone + 1);
             String tongx = mapTongx.get(fin);
             String ho = mapHo.get(fin);
-            String biengSjyix = mapBiengSjyix.get(yonh);
-
-            return mux + sjep + yonh + dryungNriux + tongx + ho + " " + biengSjyix;
+            String sjeng = "平上去入".substring(tone, tone + 1);
+            return new Analysis(mux, sjep, yonhGheh, yonhMiuk, dryungNriux, tongx, ho, sjeng);
         }
 
         public static List<String> getAllTones(String s) {
@@ -875,15 +989,23 @@ public class Orthography {
             }
             reader.close();
 
-            // Middle Chinese: 平水韻
-            inputStream = resources.openRawResource(R.raw.orthography_mc_bieng_sjyix);
+            // Middle Chinese: Pinyin systems
+            inputStream = resources.openRawResource(R.raw.orthography_mc_syllable_info);
             reader = new BufferedReader(new InputStreamReader(inputStream));
+            String[] pinyinHeaders = null;
             while ((line = reader.readLine()) != null) {
                 if (line.equals("") || line.charAt(0) == '#') continue;
-                fields = line.split("\\s+");
-                for (int i = 0; i < fields[1].length(); i++) {
-                    MiddleChinese.mapBiengSjyix.put(fields[1].charAt(i), fields[0]);
+                fields = line.split("\t");
+                if (pinyinHeaders == null) {
+                    pinyinHeaders = fields;
+                    continue;
                 }
+                if (fields.length == 0 || MiddleChinese.mapInfos.containsKey(fields[0])) continue;
+                Map<String, String> row = new HashMap<String, String>();
+                for (int i = 1; i < pinyinHeaders.length && i < fields.length; i++) {
+                    row.put(pinyinHeaders[i], fields[i]);
+                }
+                MiddleChinese.mapInfos.put(fields[0], row);
             }
             reader.close();
 

@@ -10,7 +10,9 @@ import android.database.Cursor;
 import android.preference.PreferenceManager;
 import android.widget.CursorAdapter;
 import android.text.Spannable;
+import android.text.SpannableString;
 import android.text.style.ForegroundColorSpan;
+import android.text.style.RelativeSizeSpan;
 import android.text.style.StyleSpan;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -79,14 +81,9 @@ public class SearchResultCursorAdapter extends CursorAdapter implements Masks {
         // Middle Chinese
         string = cursor.getString(cursor.getColumnIndex("mc"));
         textView = (TextView) view.findViewById(R.id.text_mc);
-        textView.setText(middleChineseDisplayer.display(string));
-        textView = (TextView) view.findViewById(R.id.text_mc_detail);
+        setMiddleChineseText(textView, middleChineseDisplayer.display(string));
         if (string != null) {
-            textView.setText(middleChineseDetailDisplayer.display(string));
             tag |= MASK_MC;
-        }
-        else {
-            textView.setText("");
         }
 
         // Mandarin
@@ -244,6 +241,40 @@ public class SearchResultCursorAdapter extends CursorAdapter implements Masks {
         }
     }
 
+    private void setMiddleChineseText(TextView view, String s) {
+        StringBuilder sb = new StringBuilder();
+        List<Integer> subscriptStarts = new ArrayList<Integer>();
+        List<Integer> subscriptEnds = new ArrayList<Integer>();
+
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+            if (c == '(' && i > 0 && isHanzi(s.charAt(i - 1))) {
+                int q = s.indexOf(')', i);
+                if (q > i + 1 && isHanzi(s.charAt(i + 1))) {
+                    int start = sb.length();
+                    sb.append(s.substring(i + 1, q));
+                    subscriptStarts.add(start);
+                    subscriptEnds.add(sb.length());
+                    i = q;
+                    continue;
+                }
+            }
+            sb.append(c);
+        }
+
+        SpannableString spannable = new SpannableString(sb.toString());
+        for (int i = 0; i < subscriptStarts.size(); i++) {
+            int start = subscriptStarts.get(i);
+            int end = subscriptEnds.get(i);
+            spannable.setSpan(new RelativeSizeSpan(0.75f), start, end, Spannable.SPAN_INCLUSIVE_EXCLUSIVE);
+        }
+        view.setText(spannable, BufferType.SPANNABLE);
+    }
+
+    private boolean isHanzi(char c) {
+        return c >= '\u4E00' && c <= '\u9FA5';
+    }
+
     private abstract static class Displayer {
         protected static final String NULL_STRING = "-";
 
@@ -281,13 +312,15 @@ public class SearchResultCursorAdapter extends CursorAdapter implements Masks {
 
     private final Displayer middleChineseDisplayer = new Displayer() {
         public String lineBreak(String s) {return s.replace(",", "\n");}
-        public String displayOne(String s) {return Orthography.MiddleChinese.display(s);}
-    };
-
-    private final Displayer middleChineseDetailDisplayer = new Displayer() {
-        public String lineBreak(String s) {return s.replace(",", "\n");}
-        public String displayOne(String s) {return "(" + Orthography.MiddleChinese.detail(s) + ")";}
-        public String display(String s) {return " " + super.display(s);}
+        public String displayOne(String s) {
+            SharedPreferences sp = PreferenceManager.getDefaultSharedPreferences(context);
+            Resources r = context.getResources();
+            int style = sp.getInt(r.getString(R.string.pref_key_middle_chinese_display), Orthography.MiddleChinese.QIEYUN);
+            return Orthography.MiddleChinese.display(s, style) + " (" + Orthography.MiddleChinese.detail(s) + ")";
+        }
+        public String display(String s) {
+            return super.display(s).replaceAll("([\\u4E00-\\u9FA5]) \\(([\\u4E00-\\u9FA5]+)\\)", "$1($2)");
+        }
     };
 
     private final Displayer mandarinDisplayer = new Displayer() {
