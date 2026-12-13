@@ -49,6 +49,7 @@ public class Orthography {
         public static final int POLYHEDRON = 0;
         public static final int QIEYUN = 1;
         public static final int BAXTER = 2;
+        public static final int ZYENGIO = 3;
 
         private static Map<String, String> mapInitials = new HashMap<String, String>();
         private static Map<String, String> mapFinals = new HashMap<String, String>();
@@ -70,17 +71,79 @@ public class Orthography {
             if (style == POLYHEDRON) {
                 return s.replace('0', '\'');
             }
-
+            char lastChar = s.charAt(s.length() - 1);
+            if (style == ZYENGIO) {
+                if (lastChar == 'x' || lastChar == 'h' ) {
+                    s = s.substring(0, s.length() - 1);
+                };
+            }
             Analysis analysis = analyze(s);
             if (analysis != null) {
                 Map<String, String> row = analysis.info();
-                String column = style == BAXTER ? "白一平拼音" : "切韻拼音";
+                String column = switch (style) {
+                    case BAXTER -> "白一平拼音";
+                    case ZYENGIO -> "隋語拼音";
+                    default -> "切韻拼音";
+                };
                 if (row != null && row.containsKey(column)) {
-                    return row.get(column);
+                    String mcs = row.get(column);
+
+                    if (style == ZYENGIO && mcs != null && s != null && !s.isEmpty()) {
+
+                        mcs = switch (lastChar) {
+                            case 'h' -> accentuate(mcs, "\u0302");
+                            case 'x' -> accentuate(mcs, "\u0301");
+                            default -> mcs;
+                        };
+                    }
+                    return mcs;
                 }
             }
             // Restore apostrophes and mark fallback to the original database form.
             return "[" + s.replace('0', '\'') + "]";
+        }
+
+        private static String accentuate(String word, String accent) {
+            if (word == null || word.isEmpty() || accent == null || accent.isEmpty()) {
+                return word;
+            }
+
+            int targetIndex = findMainVowelIndex(word);
+            if (targetIndex < 0) {
+                return word;
+            }
+
+            return word.substring(0, targetIndex + 1)
+                    + accent
+                    + word.substring(targetIndex + 1, word.length());
+        }
+
+        private static int findMainVowelIndex(String word) {
+            for (int i = 0; i < word.length(); i++) {
+                char c = word.charAt(i);
+                if (c == 'e' || c == 'a' || c == 'ə' || c == 'o') {
+                    return i;
+                }
+            }
+
+            int iuIndex = word.indexOf("iu");
+            if (iuIndex >= 0) {
+                return iuIndex;
+            }
+
+            int yiIndex = word.indexOf("yi");
+            if (yiIndex >= 0) {
+                return yiIndex;
+            }
+
+            for (int i = 0; i < word.length(); i++) {
+                char c = word.charAt(i);
+                if (c == 'u' || c == 'i' || c == 'y') {
+                    return i;
+                }
+            }
+
+            return -1;
         }
 
         public static String detail(String s) {

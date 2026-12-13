@@ -135,6 +135,7 @@
         <item>Polyhedron 拼音</item>
         <item>切韻拼音</item>
         <item>白一平轉寫</item>
+        <item>隋語拼音</item>
     </string-array>
 
     <string name="pref_key_mandarin_display">MANDARIN_DISPLAY</string>
