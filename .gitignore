@@ -10,5 +10,7 @@ pretty.py
 .idea/
 build/
 app/build/
+app/release/
 .tmp_db/
 local.properties
+key.jks

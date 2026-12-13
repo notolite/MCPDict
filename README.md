@@ -1,4 +1,8 @@
-<h1>版本說明</h1>
+<h2>版本說明: notolite/MCPDict</h2>
+<p>This fork added Zyeŋió option to Middle Chinese.</p>
+<p>For Zyeŋió, see <a href="https://github.com/kytlogia/Zyevio/">kytlogia: Zyevio</a></p>
+
+<h2>版本說明: colescu/MCPDict</h2>
 
 <p>　　本版本爲苦芋頭基於原作者 Maigo 於 2016 年更新的最後版本所做的微調，修改內容如下：</p>
 
