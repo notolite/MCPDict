@@ -74,7 +74,7 @@
 幫江江二平	博	江	poeung	paewng	proŋ
 匣江江二平	下	江	ghoeung	haewng	xroŋ
 滂江江二平	匹	江	phoeung	phaewng	phroŋ
-來江江二平	吕	江	loeung	laewng	
+來江江二平	吕	江	loeung	laewng	lroŋ
 生江江二平	所	江	sroeung	sraewng	sroŋ
 並江江二平	薄	江	boeung	baewng	broŋ
 曉江江二平	許	江	hoeung	xaewng	qhroŋ
@@ -122,7 +122,7 @@
 徹止支三開平	丑	知	trhie	trhje	thrie
 明止支三開A平	武	移	mie	mjie	mie
 清止支三開平	此	移	tshie	tshje	chie
-知止支三開平	陟	離	trie	trje	
+知止支三開平	陟	離	trie	trje	trie
 影止支三開B平	於	離	qye	'je	qrie
 澄止支三開平	直	離	drie	drje	drie
 心止支三合平	息	爲	swie	sjwe	sye
@@ -138,10 +138,10 @@
 知止支三合平	竹	垂	trwie	trjwe	trye
 精止支三合平	子	垂	tswie	tsjwe	cye
 昌止支三開平	叱	支	tjhie	tsyhe	thie
-莊止支三開平	側	宜	tsrye	tsrje	
+莊止支三開平	側	宜	tsrye	tsrje	crie
 滂止支三開A平	匹	支	phie	phjie	phie
 以止支三合平	悅	吹	jwie	ywe	jye
-崇止支三開平	士	宜	dzrye	dzrje	
+崇止支三開平	士	宜	dzrye	dzrje	dzrie
 章止脂三開平	旨	夷	tji	tsyij	ti
 以止脂三開平	以	脂	ji	yij	ji
 生止脂三開平	疏	夷	sryi	srij	sri
@@ -248,7 +248,7 @@
 莊遇魚三平	側	魚	tsryo	tsrjo	crio
 常遇魚三平	署	魚	djyo	dzyo	dio
 娘遇魚三平	女	余	nryo	nrjo	nrio
-疑遇虞三平	遇	俱	nguo	ngju	
+疑遇虞三平	遇	俱	nguo	ngju	ŋyo
 初遇虞三平	測	隅	tsrhuo	tsrhju	chryo
 明遇虞三平	武	夫	muo	mju	myo
 云遇虞三平	羽	俱	uo	hju	xyo
@@ -322,7 +322,7 @@
 見蟹佳二開平	古	膎	kee	kea	kre
 匣蟹佳二開平	戸	佳	ghee	hea	xre
 並蟹佳二開平	薄	佳	bee	bea	bre
-見蟹佳二合平	古	蛙	kwee	kwea	
+見蟹佳二合平	古	蛙	kwee	kwea	krue
 影蟹佳二合平	烏	媧	qwee	'wea	qrue
 溪蟹佳二合平	苦	緺	khwee	khwea	khrue
 崇蟹佳二開平	士	佳	dzree	dzrea	dzre
@@ -384,7 +384,7 @@
 定蟹咍一開平	徒	哀	deoj	doj	dəi
 見蟹咍一開平	古	哀	keoj	koj	kəi
 從蟹咍一開平	昨	哉	dzeoj	dzoj	dzəi
-來蟹咍一開平	落	哀	leoj	loj	
+來蟹咍一開平	落	哀	leoj	loj	ləi
 精蟹咍一開平	祖	才	tseoj	tsoj	cəi
 清蟹咍一開平	倉	才	tsheoj	tshoj	chəi
 透蟹咍一開平	土	來	theoj	thoj	thəi
@@ -393,7 +393,7 @@
 疑蟹咍一開平	五	來	ngeoj	ngoj	ŋəi
 泥蟹咍一開平	奴	來	neoj	noj	nəi
 端蟹咍一開平	丁	來	teoj	toj	təi
-章臻眞三開平	職	鄰	tjin	tsyin	
+章臻眞三開平	職	鄰	tjin	tsyin	tin
 徹臻眞三開平	丑	人	trhin	trhin	thrin
 影臻眞三開A平	於	眞	qin	'jin	qin
 心臻眞三開平	息	鄰	sin	sin	sin
@@ -619,11 +619,11 @@
 常山仙三合平	市	緣	djwien	dzywen	dyen
 云山仙三合平	王	權	uen	hjwen	xryen
 莊山仙三合平	莊	緣	tsruen	tsrjwen	cryen
-生山仙三合平	山	貟	sruen	srjwen	
+生山仙三合平	山	貟	sruen	srjwen	sryen
 徹山仙三合平	丑	緣	trhwien	trhjwen	thryen
 羣山仙三開B平	渠	焉	gyen	gjen	grien
 溪山仙三開B平	去	乾	khyen	khjen	khrien
-羣山仙三合B平	巨	貟	guen	gjwen	
+羣山仙三合B平	巨	貟	guen	gjwen	gryen
 澄山仙三合平	直	攣	drwien	drjwen	dryen
 來山仙三合平	吕	貟	lwien	ljwen	
 溪山仙三合B平	丘	圓	khuen	khjwen	khryen
@@ -631,7 +631,7 @@
 云山仙三開平	有	乾	yen	hjen	xrien
 影山仙三合B平	於	權	quen	'jwen	qryen
 昌山仙三開平	尺	延	tjhien	tsyhen	thien
-見山仙三合B平	居	貟	kuen	kjwen	
+見山仙三合B平	居	貟	kuen	kjwen	kryen
 心效蕭四平	蘇	彫	sew	sew	seu
 透效蕭四平	吐	彫	thew	thew	theu
 端效蕭四平	都	聊	tew	tew	teu
@@ -696,7 +696,7 @@
 曉效豪一平	呼	毛	haw	xaw	qhau
 明效豪一平	莫	袍	maw	maw	mau
 透效豪一平	土	刀	thaw	thaw	thau
-端效豪一平	都	牢	taw	taw	
+端效豪一平	都	牢	taw	taw	tau
 心效豪一平	蘇	遭	saw	saw	sau
 並效豪一平	薄	襃	baw	baw	bau
 幫效豪一平	博	毛	paw	paw	pau
@@ -747,7 +747,7 @@
 溪果戈三開平	丘	伽	khya	khja	khia
 見果戈三開平	居	伽	kya	kja	kia
 羣果戈三合平	巨	靴	gua	gjwa	gya
-來果戈三合平	縷	𩨷	lua	ljwa	
+來果戈三合平	縷	𩨷	lua	ljwa	lya
 明假麻二開平	莫	霞	mae	mae	mra
 昌假麻三開平	尺	遮	tjhiae	tsyhae	thia
 書假麻三開平	式	車	sjiae	syae	shia
@@ -765,7 +765,7 @@
 滂假麻二開平	普	巴	phae	phae	phra
 影假麻二開平	於	加	qae	'ae	qra
 幫假麻二開平	伯	加	pae	pae	pra
-初假麻二開平	初	牙	tsrhae	tsrhae	
+初假麻二開平	初	牙	tsrhae	tsrhae	chra
 生假麻二開平	所	加	srae	srae	sra
 疑假麻二開平	五	加	ngae	ngae	ŋra
 莊假麻二開平	側	加	tsrae	tsrae	cra
@@ -789,7 +789,7 @@
 溪假麻二開平	乞	加	khae	khae	khra
 以宕陽三開平	與	章	jyang	yang	jiaŋ
 邪宕陽三開平	似	羊	zyang	zjang	ziaŋ
-來宕陽三開平	吕	張	lyang	ljang	
+來宕陽三開平	吕	張	lyang	ljang	liaŋ
 曉宕陽三開平	許	良	hyang	xjang	qhiaŋ
 書宕陽三開平	式	羊	sjyang	syang	shiaŋ
 並宕陽三合平	符	方	buang	bjang	byaŋ
@@ -816,7 +816,7 @@
 云宕陽三合平	雨	方	uang	hjwang	xyaŋ
 影宕陽三開平	於	良	qyang	'jang	qiaŋ
 羣宕陽三開平	巨	良	gyang	gjang	giaŋ
-徹宕陽三開平	褚	羊	trhyang	trhjang	
+徹宕陽三開平	褚	羊	trhyang	trhjang	thriaŋ
 滂宕陽三合平	敷	方	phuang	phjang	phyaŋ
 羣宕陽三合平	巨	王	guang	gjwang	gyaŋ
 定宕唐一開平	徒	郎	dang	dang	daŋ
@@ -839,7 +839,7 @@
 精宕唐一開平	則	郎	tsang	tsang	caŋ
 泥宕唐一開平	奴	當	nang	nang	naŋ
 並宕唐一開平	步	光	bang	bang	baŋ
-疑宕唐一開平	五	剛	ngang	ngang	
+疑宕唐一開平	五	剛	ngang	ngang	ŋaŋ
 從宕唐一開平	昨	郎	dzang	dzang	dzaŋ
 溪宕唐一合平	苦	光	khwang	khwang	khuaŋ
 幫宕唐一開平	博	旁	pang	pang	paŋ
@@ -879,7 +879,7 @@
 匣梗耕二開平	戸	耕	gheeng	heang	xreŋ
 知梗耕二開平	中	莖	treeng	treang	treŋ
 影梗耕二開平	烏	莖	qeeng	'eang	qreŋ
-崇梗耕二開平	士	耕	dzreeng	dzreang	
+崇梗耕二開平	士	耕	dzreeng	dzreang	dzreŋ
 初梗耕二開平	楚	耕	tsrheeng	tsrheang	chreŋ
 娘梗耕二開平	女	耕	nreeng	nreang	nreŋ
 滂梗耕二開平	普	耕	pheeng	pheang	phreŋ
@@ -957,7 +957,7 @@
 幫曾登一開平	北	滕	peong	pong	pəŋ
 精曾登一開平	作	滕	tseong	tsong	cəŋ
 明曾登一開平	武	登	meong	mong	məŋ
-從曾登一開平	昨	棱	dzeong	dzong	
+從曾登一開平	昨	棱	dzeong	dzong	dzəŋ
 並曾登一開平	步	崩	beong	bong	bəŋ
 匣曾登一合平	胡	肱	ghweong	hwong	xuəŋ
 見曾登一合平	古	弘	kweong	kwong	kuəŋ
@@ -993,7 +993,7 @@
 莊流尤三平	側	鳩	tsru	tsrjuw	cryu
 崇流尤三平	士	尤	dzru	dzrjuw	dzryu
 曉流尤三平	許	尤	hu	xjuw	qhyu
-邪流尤三平	似	由	zu	zjuw	
+邪流尤三平	似	由	zu	zjuw	zyu
 澄流尤三平	直	由	dru	drjuw	dryu
 知流尤三平	張	流	tru	trjuw	tryu
 羣流尤三平	巨	鳩	gu	gjuw	gyu
@@ -1015,9 +1015,9 @@
 從流侯一平	徂	鉤	dzou	dzuw	dzu
 並流侯一平	薄	侯	bou	buw	bu
 明流侯一平	亡	侯	mou	muw	mu
-影流幽三平	於	虯	qiw	'jiw	qiu
+影流幽三平	於	虯	qiw	'jiw	qriu
 羣流幽三平	渠	幽	giw	gjiw	griu
-幫流幽三平	甫	烋	pyiw	pjiw	priu
+幫流幽三平	甫	烋	pyiw	pjiw	piu
 來流幽三平	力	幽	liw	ljiw	liu
 見流幽三平	居	虯	kiw	kjiw	kriu
 並流幽三平	皮	彪	byiw	bjiw	briu
@@ -1101,7 +1101,7 @@
 影咸鹽三開A平	一	鹽	qiem	'jiem	qiem
 邪咸鹽三開平	徐	鹽	ziem	zjem	ziem
 生咸鹽三開平	史	炎	sryem	srjem	sriem
-澄咸鹽三開平	直	廉	driem	drjem	
+澄咸鹽三開平	直	廉	driem	drjem	driem
 羣咸鹽三開A平	巨	鹽	giem	gjiem	giem
 透咸添四開平	他	兼	them	them	them
 端咸添四開平	丁	兼	tem	tem	tem
@@ -1127,7 +1127,7 @@
 疑咸銜二開平	五	銜	ngaem	ngaem	ŋram
 初咸銜二開平	楚	銜	tsrhaem	tsrhaem	chram
 生咸銜二開平	所	銜	sraem	sraem	sram
-見咸銜二開平	古	銜	kaem	kaem	
+見咸銜二開平	古	銜	kaem	kaem	kram
 並咸銜二開平	白	銜	baem	baem	bram
 溪咸銜二開平	口	銜	khaem	khaem	khram
 疑咸嚴三開平	語	𩏩	ngyom	ngjaem	ŋiam
@@ -1186,7 +1186,7 @@
 並止支三開B上	皮	彼	byeq	bjeX	brié
 曉止支三合B上	許	委	hueq	xjweX	qhryé
 影止支三合B上	於	詭	queq	'jweX	qryé
-溪止支三合B上	去	委	khueq	khjweX	khryé
+溪止支三合B上	去	委	khueq	khjweX	khyé
 見止支三合B上	過	委	kueq	kjweX	kryé
 心止支三合上	息	委	swieq	sjweX	syé
 來止支三合上	力	委	lwieq	ljweX	lyé
@@ -1207,7 +1207,7 @@
 幫止支三開A上	并	弭	pieq	pjieX	pié
 日止支三開上	兒	氏	njieq	nyeX	nié
 明止支三開A上	綿	婢	mieq	mjieX	mié
-並止支三開A上	便	俾	bieq	bjieX	
+並止支三開A上	便	俾	bieq	bjieX	bié
 昌止支三開上	尺	氏	tjhieq	tsyheX	thié
 書止支三開上	施	是	sjieq	syeX	shié
 精止支三開上	將	此	tsieq	tsjeX	cié
@@ -1222,14 +1222,14 @@
 從止支三合上	才	捶	dzwieq	dzjweX	dzyé
 溪止支三合A上	丘	弭	khwieq	khjwieX	khyé
 娘止支三開上	女	氏	nrieq	nrjeX	nrié
-疑止支三合B上	魚	毀	ngueq	ngjweX	
+疑止支三合B上	魚	毀	ngueq	ngjweX	ŋryé
 羣止支三合B上	渠	委	gueq	gjweX	gryé
 徹止支三開上	敕	豸	trhieq	trhjeX	thrié
 知止支三開上	陟	侈	trieq	trjeX	trié
 曉止支三開B上	興	倚	hyeq	xjeX	qhrié
 溪止支三開A上	丘	弭	khieq	khjieX	khyé
 常止支三合上	時	髓	djwieq	dzyweX	dyé
-見止支三開A上	居	帋	kieq	kjieX	
+見止支三開A上	居	帋	kieq	kjieX	kié
 章止脂三開上	職	雉	tjiq	tsyijX	tí
 常止脂三開上	承	矢	djiq	dzyijX	dí
 明止脂三開B上	無	鄙	myiq	mijX	mrýi
@@ -1269,7 +1269,7 @@
 常止之三開上	時	止	djyq	dzyiX	diə́
 知止之三開上	陟	里	tryq	triX	triə́
 曉止之三開上	虚	里	hyq	xiX	qhiə́
-見止之三開上	居	理	kyq	kiX	
+見止之三開上	居	理	kyq	kiX	kiə́
 以止之三開上	羊	己	jyq	yiX	jiə́
 邪止之三開上	詳	里	zyq	ziX	ziə́
 生止之三開上	踈	士	sryq	sriX	sriə́
@@ -1398,7 +1398,7 @@
 見蟹佳二開上	佳	買	keeq	keaX	kré
 生蟹佳二開上	所	蟹	sreeq	sreaX	sré
 見蟹佳二合上	乖	買	kweeq	kweaX	krué
-匣蟹佳二合上	懷	𦫳	ghweeq	hweaX	
+匣蟹佳二合上	懷	𦫳	ghweeq	hweaX	xrué
 匣蟹皆二開上	侯	楷	gheejq	heajX	xréi
 溪蟹皆二開上	苦	駭	kheejq	kheajX	khréi
 疑蟹皆二開上	五	駭	ngeejq	ngeajX	ŋréi
@@ -1516,7 +1516,7 @@
 見臻痕一開上	古	很	keonq	konX	kə́n
 匣山寒一開上	胡	笴	ghanq	hanX	xán
 端山寒一開上	多	旱	tanq	tanX	tán
-透山寒一開上	他	但	thanq	thanX	
+透山寒一開上	他	但	thanq	thanX	thán
 心山寒一開上	蘇	旱	sanq	sanX	sán
 定山寒一開上	徒	旱	danq	danX	dán
 從山寒一開上	藏	旱	dzanq	dzanX	dzán
@@ -1626,7 +1626,7 @@
 書山仙三開上	式	善	sjienq	syenX	shién
 影山仙三開B上	於	蹇	qyenq	'jenX	qrién
 澄山仙三開上	除	善	drienq	drjenX	drién
-崇山仙三開上	士	免	dzryenq	dzrjenX	dzryén
+崇山仙三開上	士	免	dzryenq	dzrjenX	dzrién
 心效蕭四上	先	鳥	sewq	sewX	séu
 見效蕭四上	古	了	kewq	kewX	kéu
 端效蕭四上	都	了	tewq	tewX	téu
@@ -1652,7 +1652,7 @@
 明效宵三A上	亡	沼	miewq	mjiewX	miéu
 常效宵三上	市	沼	djiewq	dzyewX	diéu
 見效宵三B上	居	夭	kyewq	kjewX	kriéu
-幫效宵三B上	陂	嬌	pyewq	pjewX	
+幫效宵三B上	陂	嬌	pyewq	pjewX	priéu
 幫效宵三A上	方	小	piewq	pjiewX	piéu
 並效宵三B上	平	表	byewq	bjewX	briéu
 以效宵三上	以	沼	jiewq	yewX	jiéu
@@ -1744,7 +1744,7 @@
 並假麻二開上	傍	下	baeq	baeX	brá
 書假麻三開上	書	冶	sjiaeq	syaeX	shiá
 精假麻三開上	兹	野	tsiaeq	tsjaeX	ciá
-幫假麻二開上	博	下	paeq	paeX	
+幫假麻二開上	博	下	paeq	paeX	prá
 匣假麻二合上	胡	瓦	ghwaeq	hwaeX	xruá
 見假麻二合上	古	瓦	kwaeq	kwaeX	kruá
 疑假麻二合上	五	寡	ngwaeq	ngwaeX	ŋruá
@@ -1879,7 +1879,7 @@
 並梗青四開上	蒲	迥	bengq	bengX	béŋ
 曉梗青四合上	火	迥	hwengq	xwengX	qhuéŋ
 疑梗青四開上	五	剄	ngengq	ngengX	ŋéŋ
-章曾蒸三開上			tjyngq	tsyingX	
+章曾蒸三開上			tjyngq	tsyingX	tiə́ŋ
 徹曾蒸三開上	丑	拯	trhyngq	trhingX	thriə́ŋ
 羣曾蒸三開上	其	拯	gyngq	gingX	giə́ŋ
 生曾蒸三開上	色	庱	sryngq	sringX	sriə́ŋ
@@ -1932,13 +1932,13 @@
 精流侯一上	子	苟	tsouq	tsuwX	cú
 溪流侯一上	苦	后	khouq	khuwX	khú
 定流侯一上	徒	口	douq	duwX	dú
-清流侯一上	倉	苟	tshouq	tshuwX	
+清流侯一上	倉	苟	tshouq	tshuwX	chú
 影流幽三上	於	糾	qiwq	'jiwX	qríu
 見流幽三上	居	黝	kiwq	kjiwX	kríu
 羣流幽三上	渠	黝	giwq	gjiwX	gríu
 清深侵三開上	七	稔	tshimq	tshimX	chím
 澄深侵三開上	直	稔	drimq	drimX	drím
-溪深侵三開A上	丘	甚	khyimq	khimX	khím
+溪深侵三開A上	丘	甚	khyimq	khimX	khrím
 來深侵三開上	力	稔	limq	limX	lím
 心深侵三開上	斯	甚	simq	simX	sím
 徹深侵三開上	丑	甚	trhimq	trhimX	thrím
@@ -2016,7 +2016,7 @@
 溪咸添四開上	苦	簟	khemq	khemX	khém
 來咸添四開上	力	忝	lemq	lemX	lém
 匣咸添四開上	胡	忝	ghemq	hemX	xém
-清咸添四開上	靑	忝	tshemq	tshemX	
+清咸添四開上	靑	忝	tshemq	tshemX	chém
 明咸添四開上	明	忝	memq	memX	mém
 疑咸嚴三開上	魚	掩	ngyomq	ngjaemX	ŋiám
 溪咸嚴三開上	丘	广	khyomq	khjaemX	khiám
@@ -2177,7 +2177,7 @@
 明止脂三開A去	彌	二	mih	mjijH	mî
 徹止脂三開去	丑	利	trhih	trhijH	thrî
 見止脂三開B去	几	利	kyih	kijH	krî
-羣止脂三開B去	具	冀	gyih	gijH	
+羣止脂三開B去	具	冀	gyih	gijH	grî
 羣止脂三合A去	其	季	gwih	gjwijH	gŷi
 清止脂三合去	七	醉	tshwih	tshwijH	chŷi
 日止脂三開去	而	至	njih	nyijH	nî
@@ -2306,7 +2306,7 @@
 心遇模一去	桑	故	soh	suH	sô
 從遇模一去	昨	誤	dzoh	dzuH	dzô
 泥遇模一去	乃	故	noh	nuH	nô
-幫遇模一去	博	故	poh	puH	
+幫遇模一去	博	故	poh	puH	pô
 影遇模一去	烏	路	qoh	'uH	qô
 滂遇模一去	普	故	phoh	phuH	phô
 清遇模一去	倉	故	tshoh	tshuH	chô
@@ -2340,18 +2340,18 @@
 心蟹祭三合去	相	銳	swiejh	sjwejH	syêi
 云蟹祭三合去	于	歲	uejh	hjwejH	xryêi
 日蟹祭三合去	而	銳	njwiejh	nywejH	nyêi
-章蟹祭三合去	之	芮	tjwiejh	tsywejH	
+章蟹祭三合去	之	芮	tjwiejh	tsywejH	tyêi
 生蟹祭三合去	山	芮	sruejh	srjwejH	sryêi
 清蟹祭三合去	此	芮	tshwiejh	tshjwejH	chyêi
 以蟹祭三合去	以	芮	jwiejh	ywejH	jyêi
-知蟹祭三合去	陟	衞	trwiejh	trjwejH	
+知蟹祭三合去	陟	衞	trwiejh	trjwejH	tryêi
 書蟹祭三合去	舒	芮	sjwiejh	sywejH	shyêi
 並蟹祭三開A去	毗	祭	biejh	bjiejH	biêi
 初蟹祭三合去	楚	稅	tsrhuejh	tsrhjwejH	chryêi
 邪蟹祭三合去	祥	歲	zwiejh	zjwejH	zyêi
 幫蟹祭三開A去	必	袂	piejh	pjiejH	piêi
-見蟹祭三合B去	居	衞	kuejh	kjwejH	
-明蟹祭三開A去	彌	𡚁	miejh	mjiejH	
+見蟹祭三合B去	居	衞	kuejh	kjwejH	kryêi
+明蟹祭三開A去	彌	𡚁	miejh	mjiejH	miêi
 生蟹祭三開去	所	例	sryejh	srjejH	sriêi
 昌蟹祭三開去	尺	制	tjhiejh	tsyhejH	thiêi
 章蟹祭三開去	征	例	tjiejh	tsyejH	tiêi
@@ -2373,7 +2373,7 @@
 精蟹祭三合去	子	芮	tswiejh	tsjwejH	cyêi
 滂蟹祭三開A去	匹	蔽	phiejh	phjiejH	phiêi
 溪蟹廢三合去	丘	吠	khuojh	khjwojH	khyâi
-曉蟹廢三合去	呼	吠	huojh	xjwojH	
+曉蟹廢三合去	呼	吠	huojh	xjwojH	qhyâi
 透蟹泰一開去	他	蓋	thajh	thajH	thâi
 見蟹泰一開去	古	太	kajh	kajH	kâi
 疑蟹泰一開去	五	蓋	ngajh	ngajH	ŋâi
@@ -2382,7 +2382,7 @@
 定蟹泰一開去	徒	蓋	dajh	dajH	dâi
 匣蟹泰一開去	胡	蓋	ghajh	hajH	xâi
 端蟹泰一開去	當	蓋	tajh	tajH	tâi
-幫蟹泰一開去	博	蓋	pajh	pajH	
+幫蟹泰一開去	博	蓋	pajh	pajH	pâi
 滂蟹泰一開去	普	蓋	phajh	phajH	phâi
 匣蟹泰一合去	黃	外	ghwajh	hwajH	xuâi
 定蟹泰一合去	杜	外	dwajh	dwajH	duâi
@@ -2441,7 +2441,7 @@
 曉蟹皆二合去	火	怪	hweejh	xweajH	qhruêi
 生蟹皆二開去	所	拜	sreejh	sreajH	srêi
 溪蟹皆二開去	苦	戒	kheejh	kheajH	khrêi
-見蟹夬二合去	古	賣	kwaejh	kwaejH	kruê
+見蟹夬二合去	古	賣	kwaejh	kwaejH	kruâi
 溪蟹夬二合去	苦	夬	khwaejh	khwaejH	khruâi
 明蟹夬二開去	莫	話	maejh	maejH	mrâi
 匣蟹夬二合去	下	快	ghwaejh	hwaejH	xruâi
@@ -2482,13 +2482,13 @@
 心蟹咍一開去	先	代	seojh	sojH	sə̂i
 透蟹咍一開去	他	代	theojh	thojH	thə̂i
 見蟹咍一開去	古	代	keojh	kojH	kə̂i
-溪蟹咍一開去	苦	蓋	kheojh	khojH	khâi
+溪蟹咍一開去	苦	蓋	kheojh	khojH	khə̂i
 疑蟹咍一開去	五	漑	ngeojh	ngojH	ŋə̂i
 影蟹咍一開去	烏	代	qeojh	'ojH	qə̂i
 匣蟹咍一開去	胡	槩	gheojh	hojH	xə̂i
 泥蟹咍一開去	奴	代	neojh	nojH	nə̂i
 端蟹咍一開去	都	代	teojh	tojH	tə̂i
-來蟹咍一開去	洛	代	leojh	lojH	
+來蟹咍一開去	洛	代	leojh	lojH	lə̂i
 清蟹咍一開去	倉	代	tsheojh	tshojH	chə̂i
 從蟹咍一開去	昨	代	dzeojh	dzojH	dzə̂i
 曉蟹咍一開去	海	愛	heojh	xojH	qhə̂i
@@ -2508,7 +2508,7 @@
 澄臻眞三開去	直	刃	drinh	drinH	drîn
 常臻眞三開去	時	刃	djinh	dzyinH	dîn
 書臻眞三開去	試	刃	sjinh	syinH	shîn
-溪臻眞三開B去	去	刃	khinh	khjinH	khrîn
+溪臻眞三開B去	去	刃	khinh	khjinH	khîn
 疑臻眞三開B去	魚	覲	ngyinh	nginH	ŋrîn
 精臻眞三開去	即	刃	tsinh	tsinH	cîn
 曉臻眞三開B去	許	覲	hyinh	xinH	qhrîn
@@ -2517,7 +2517,7 @@
 初臻臻三開去	初	覲	tsrhyinh	tsrhinH	chrîn
 影臻眞三開A去	於	刃	qinh	'jinH	qîn
 徹臻眞三開去	丑	刃	trhinh	trhinH	thrîn
-滂臻眞三開A去	匹	刃	phinh	phjinH	
+滂臻眞三開A去	匹	刃	phinh	phjinH	phîn
 清臻眞三開去	七	遴	tshinh	tshinH	chîn
 溪臻眞三開A去	羌	印	khinh	khjinH	khîn
 見臻諄三合A去	九	峻	kwinh	kjwinH	kŷn
@@ -2534,7 +2534,7 @@
 滂臻文三合去	匹	問	phunh	phjunH	phyûn
 幫臻文三合去	方	問	punh	pjunH	pyûn
 影臻文三合去	於	問	qunh	'junH	qyûn
-見臻文三合去	居	運	kunh	kjunH	krŷn
+見臻文三合去	居	運	kunh	kjunH	kyûn
 羣臻文三合去	渠	運	gunh	gjunH	gyûn
 並臻文三合去	扶	問	bunh	bjunH	byûn
 曉臻欣三開去	香	靳	hynh	xj+nH	qhiə̂n
@@ -2556,7 +2556,7 @@
 羣臻元三開去	渠	建	gyonh	gjonH	giân
 滂臻元三合去	芳	万	phuonh	phjonH	phyân
 云臻元三合去	于	願	uonh	hjwonH	xyân
-疑臻元三開去	語	堰	ngyonh	ngjonH	
+疑臻元三開去	語	堰	ngyonh	ngjonH	ŋiân
 羣臻元三合去	臼	万	guonh	gjwonH	gyân
 見臻元三合去	居	願	kuonh	kjwonH	kyân
 匣臻魂一合去	胡	困	ghonh	hwonH	xûn
@@ -2582,7 +2582,7 @@
 疑臻痕一開去	五	恨	ngeonh	ngonH	ŋə̂n
 影臻痕一開去	烏	恨	qeonh	'onH	qə̂n
 匣山寒一開去	侯	旰	ghanh	hanH	xân
-透山寒一開去	他	旦	thanh	thanH	thán
+透山寒一開去	他	旦	thanh	thanH	thân
 影山寒一開去	烏	旰	qanh	'anH	qân
 端山寒一開去	得	按	tanh	tanH	tân
 定山寒一開去	徒	案	danh	danH	dân
@@ -2639,7 +2639,7 @@
 匣山山二合去	胡	辨	ghweenh	hweanH	xruên
 明山山二開去	亡	莧	meenh	meanH	mrên
 澄山山二開去	丈	莧	dreenh	dreanH	trên
-幫山山二開去	晡	幻	peenh	peanH	
+幫山山二開去	晡	幻	peenh	peanH	prên
 見山山二合去	古	幻	kweenh	kweanH	kruên
 心山先四開去	蘇	佃	senh	senH	sên
 清山先四開去	倉	甸	tshenh	tshenH	chên
@@ -2687,7 +2687,7 @@
 清山仙三合去	七	絹	tshwienh	tshjwenH	chyên
 並山仙三開B去	皮	變	byenh	bjenH	bryên
 邪山仙三合去	辝	戀	zwienh	zjwenH	zyên
-心山仙三合去	息	絹	swienh	sjwenH	
+心山仙三合去	息	絹	swienh	sjwenH	syên
 崇山仙三合去	士	戀	dzruenh	dzrjwenH	dzryên
 莊山仙三合去	莊	眷	tsruenh	tsrjwenH	cryên
 澄山仙三合去	直	戀	drwienh	drjwenH	dryên
@@ -2716,15 +2716,15 @@
 影效蕭四去	烏	叫	qewh	'ewH	qêu
 曉效蕭四去	火	弔	hewh	xewH	qhêu
 心效宵三去	私	妙	siewh	sjewH	siêu
-章效宵三去	之	少	tjiewh	tsyewH	tiéu
+章效宵三去	之	少	tjiewh	tsyewH	tiêu
 以效宵三去	弋	照	jiewh	yewH	jiêu
-影效宵三A去	於	𥬇	qiewh	'jiewH	
+影效宵三A去	於	𥬇	qiewh	'jiewH	qiêu
 澄效宵三去	直	照	driewh	drjewH	driêu
 常效宵三去	寔	照	djiewh	dzyewH	diêu
 羣效宵三B去	渠	廟	gyewh	gjewH	griêu
 滂效宵三A去	匹	妙	phiewh	phjiewH	phiêu
-從效宵三去	才	𥬇	dziewh	dzjewH	
-明效宵三A去	彌	𥬇	miewh	mjiewH	
+從效宵三去	才	𥬇	dziewh	dzjewH	dziêu
+明效宵三A去	彌	𥬇	miewh	mjiewH	miêu
 清效宵三去	七	肖	tshiewh	tshjewH	chiêu
 來效宵三去	力	照	liewh	ljewH	liêu
 溪效宵三B去	丘	召	khyewh	khjewH	khriêu
@@ -2755,7 +2755,7 @@
 影效肴二去	於	敎	qaewh	'aewH	qrâu
 疑效肴二去	五	敎	ngaewh	ngaewH	ŋrâu
 崇效肴二去	士	稍	dzraewh	dzraewH	dzrâu
-匣效豪一去	胡	到	ghawh	hawH	
+匣效豪一去	胡	到	ghawh	hawH	xâu
 定效豪一去	徒	到	dawh	dawH	dâu
 端效豪一去	都	導	tawh	tawH	tâu
 見效豪一去	古	到	kawh	kawH	kâu
@@ -2890,7 +2890,7 @@
 見宕唐一開去	古	浪	kangh	kangH	kâŋ
 曉宕唐一合去	呼	浪	hwangh	xwangH	qhuâŋ
 明宕唐一開去	莫	浪	mangh	mangH	mâŋ
-影宕唐一合去	烏	浪	qwangh	'wangH	qâŋ
+影宕唐一合去	烏	浪	qwangh	'wangH	quâŋ
 影梗庚三開去	於	敬	qyaengh	'jaengH	qriêŋ
 見梗庚三開去	居	慶	kyaengh	kjaengH	kriêŋ
 羣梗庚三開去	渠	敬	gyaengh	gjaengH	griêŋ
@@ -2972,7 +2972,7 @@
 定曾登一開去	徒	亘	deongh	dongH	də̂ŋ
 明曾登一開去	武	亘	meongh	mongH	mə̂ŋ
 幫曾登一開去	方	隥	peongh	pongH	pə̂ŋ
-並曾登一開去	父	鄧	beongh	bongH	
+並曾登一開去	父	鄧	beongh	bongH	bə̂ŋ
 來曾登一開去	魯	鄧	leongh	longH	lə̂ŋ
 精曾登一開去	子	鄧	tseongh	tsongH	cə̂ŋ
 心曾登一開去	思	贈	seongh	songH	sə̂ŋ
@@ -2987,7 +2987,7 @@
 曉流尤三去	許	救	huh	xjuwH	qhyû
 章流尤三去	職	救	tjuh	tsyuwH	tyû
 羣流尤三去	巨	救	guh	gjuwH	gyû
-生流尤三去	所	祐	sruh	srjuwH	
+生流尤三去	所	祐	sruh	srjuwH	sryû
 莊流尤三去	側	救	tsruh	tsrjuwH	cryû
 滂流尤三去	敷	救	phuh	phjuwH	phyû
 初流尤三去	初	救	tsrhuh	tsrhjuwH	chryû
@@ -2995,8 +2995,8 @@
 徹流尤三去	丑	救	trhuh	trhjuwH	thryû
 來流尤三去	力	救	luh	ljuwH	lyû
 心流尤三去	息	救	suh	sjuwH	syû
-精流尤三去	即	就	tsuh	tsjuwH	
-崇流尤三去	鋤	祐	dzruh	dzrjuwH	
+精流尤三去	即	就	tsuh	tsjuwH	cyû
+崇流尤三去	鋤	祐	dzruh	dzrjuwH	dzryû
 從流尤三去	疾	僦	dzuh	dzjuwH	dzyû
 娘流尤三去	女	救	nruh	nrjuwH	nryû
 並流尤三去	扶	富	buh	bjuwH	byû
@@ -3098,11 +3098,11 @@
 從咸添四開去	漸	念	dzemh	dzemH	dzêm
 見咸添四開去	古	念	kemh	kemH	kêm
 溪咸添四開去	苦	念	khemh	khemH	khêm
-來咸添四開去	力	店	lemh	lemH	
+來咸添四開去	力	店	lemh	lemH	lêm
 疑咸嚴三開去	魚	欠	ngyomh	ngjaemH	ŋiâm
 曉咸嚴三開去	許	欠	hyomh	xjaemH	qhiâm
 溪咸嚴三開去	丘	釅	khyomh	khjaemH	khiâm
-明咸凡三合去	亡	劒	muomh	mjomH	
+明咸凡三合去	亡	劒	muomh	mjomH	myâm
 匣咸咸二開去	戸	韽	gheemh	heamH	xrêm
 影咸咸二開去	於	陷	qeemh	'eamH	qrêm
 莊咸咸二開去	莊	陷	tsreemh	tsreamH	crêm
@@ -3114,19 +3114,19 @@
 娘咸咸二開去	尼	賺	nreemh	nreamH	nrêm
 疑咸咸二開去	玉	陷	ngeemh	ngeamH	ŋrêm
 見咸銜二開去	格	懺	kaemh	kaemH	krâm
-初咸銜二開去	楚	鑒	tsrhaemh	tsrhaemH	
+初咸銜二開去	楚	鑒	tsrhaemh	tsrhaemH	chrâm
 莊咸銜二開去	子	鑑	tsraemh	tsraemH	crâm
 生咸銜二開去	所	鑑	sraemh	sraemH	srâm
 曉咸銜二開去	許	鑑	haemh	xaemH	qhrâm
 並咸銜二開去	蒲	鑑	baemh	baemH	brâm
 匣咸銜二開去	胡	懺	ghaemh	haemH	xrâm
 崇咸銜二開去	士	懺	dzraemh	dzraemH	dzrâm
-影咸銜二開去			qaemh	'aemH	
+影咸銜二開去			qaemh	'aemH	qrâm
 並咸凡三合去	扶	泛	buomh	bjomH	byâm
 滂咸凡三合去	孚	梵	phuomh	phjomH	phyâm
 見咸嚴三開去	居	欠	kyomh	kjaemH	kiâm
-溪咸嚴三開去	去	劒	khyomh	khjaemH	
-影咸嚴三開去	於	劒	qyomh	'jaemH	
+溪咸嚴三開去	去	劒	khyomh	khjaemH	khiâm
+影咸嚴三開去	於	劒	qyomh	'jaemH	qiâm
 影通東一入	烏	谷	qouk	'uwk	quk
 定通東一入	徒	谷	douk	duwk	duk
 見通東一入	古	禄	kouk	kuwk	kuk
@@ -3225,7 +3225,7 @@
 影江江二入	於	角	qoeuk	'aewk	qrok
 娘江江二入	女	角	nroeuk	nraewk	nrok
 徹江江二入	敕	角	trhoeuk	trhaewk	throk
-來江江二入	吕	角	loeuk	laewk	
+來江江二入	吕	角	loeuk	laewk	lrok
 匣江江二入	胡	覺	ghoeuk	haewk	xrok
 曉江江二入	許	角	hoeuk	xaewk	qhrok
 初江江二入	測	角	tsrhoeuk	tsrhaewk	chrok
@@ -3269,7 +3269,7 @@
 曉臻諄三合A入	況	必	hwit	xjwit	qhyt
 船臻諄三合入	食	聿	zjwit	zywit	zhyt
 見臻諄三合A入	居	聿	kwit	kjwit	kyt
-從臻諄三合入	慈	䘏	dzwit	dzwit	
+從臻諄三合入	慈	䘏	dzwit	dzwit	dzyt
 以臻諄三合入	餘	律	jwit	ywit	jyt
 精臻諄三合入	子	聿	tswit	tswit	cyt
 心臻諄三合入	辛	聿	swit	swit	syt
@@ -3280,7 +3280,7 @@
 昌臻諄三合入	赤	律	tjhwit	tsyhwit	thyt
 清臻諄三合入	倉	聿	tshwit	tshwit	chyt
 莊臻諄三合入	側	律	tsruit	tsrwit	cryt
-曉臻眞三合B入	許	聿	hwit	xjwit	qhryt
+曉臻眞三合B入	許	聿	hwit	xjwit	qhyt
 莊臻臻三開入	阻	瑟	tsryit	tsrit	crit
 生臻臻三開入	所	櫛	sryit	srit	srit
 崇臻臻三開入	崱	瑟	dzryit	dzrit	dzrit
@@ -3295,11 +3295,11 @@
 云臻文三合入	王	勿	ut	hjut	xyut
 滂臻文三合入	敷	勿	phut	phjut	phyut
 疑臻文三合入	魚	勿	ngut	ngjut	ŋyut
-曉臻欣三開入	許	訖	hyt	xj+t	
-見臻欣三開入	居	乙	kyt	kj+t	krit
+曉臻欣三開入	許	訖	hyt	xj+t	qhiət
+見臻欣三開入	居	乙	kyt	kj+t	kiət
 疑臻欣三開入	魚	迄	ngyt	ngj+t	ŋiət
 羣臻欣三開入	其	迄	gyt	gj+t	giət
-溪臻欣三開入	去	訖	khyt	khj+t	
+溪臻欣三開入	去	訖	khyt	khj+t	khiət
 疑臻元三合入	魚	厥	nguot	ngjwot	ŋyat
 並臻元三合入	房	越	buot	bjot	byat
 云臻元三合入	王	伐	uot	hjwot	xyat
@@ -3311,8 +3311,8 @@
 明臻元三合入	望	發	muot	mjot	myat
 曉臻元三合入	許	月	huot	xjwot	qhyat
 影臻元三開入	於	歇	qyot	'jot	qiat
-曉臻元三開入	許	竭	hyot	xjot	
-見臻元三開入	居	竭	kyot	kjot	
+曉臻元三開入	許	竭	hyot	xjot	qhiat
+見臻元三開入	居	竭	kyot	kjot	kiat
 羣臻元三開入	其	謁	gyot	gjot	giat
 滂臻元三合入	拂	伐	phuot	phjot	phyat
 疑臻元三開入	語	訐	ngyot	ngjot	ŋiat
@@ -3365,7 +3365,7 @@
 精山桓一合入	子	括	tswat	tswat	cuat
 滂山桓一合入	普	活	phat	phat	phat
 透山桓一合入	他	括	thwat	thwat	thuat
-來山桓一合入	郎	括	lwat	lwat	
+來山桓一合入	郎	括	lwat	lwat	luat
 端山桓一合入	丁	括	twat	twat	tuat
 清山桓一合入	倉	括	tshwat	tshwat	chuat
 並山桓一合入	蒲	撥	bat	bat	bat
@@ -3408,7 +3408,7 @@
 娘山刪二合入	女	刮	nrwaet	nrwaet	nruat
 幫山刪二開入	百	鎋	paet	paet	prat
 見山刪二開入	古	鎋	kaet	kaet	krat
-崇山刪二開入	查	鎋	dzraet	dzraet	
+崇山刪二開入	查	鎋	dzraet	dzraet	dzrat
 知山刪二開入	陟	鎋	traet	traet	trat
 心山先四開入	先	結	set	set	set
 清山先四開入	千	結	tshet	tshet	chet
@@ -3476,7 +3476,7 @@
 生山仙三開入	山	列	sryet	srjet	sriet
 影山仙三開B入	於	列	qyet	'jet	qriet
 徹山仙三開入	丑	列	trhiet	trhjet	thriet
-曉山仙三開B入	許	列	hyet	xjet	
+曉山仙三開B入	許	列	hyet	xjet	qhriet
 昌山仙三合入	姝	雪	tjhwiet	tsyhwet	thyet
 邪山仙三合入	寺	絕	zwiet	zjwet	zyet
 昌山仙三開入	昌	列	tjhiet	tsyhet	thiet
@@ -3562,8 +3562,8 @@
 匣梗庚二開入	胡	格	ghaek	haek	xrak
 見梗庚二開入	古	伯	kaek	kaek	krak
 曉梗庚二合入	虎	伯	hwaek	xwaek	qhruak
-澄梗庚二開入	場	伯	draek	draek	
-見梗庚二合入	古	伯	kwaek	kwaek	krak
+澄梗庚二開入	場	伯	draek	draek	drak
+見梗庚二合入	古	伯	kwaek	kwaek	kruak
 娘梗庚二開入	女	白	nraek	nraek	nruak
 溪梗庚二合入	丘	擭	khwaek	khwaek	khruak
 並梗庚三開入	弼	戟	byaek	bjaek	briek
@@ -3701,7 +3701,7 @@
 心深侵三開入	先	立	sip	sip	sip
 生深侵三開入	色	立	sryip	srip	srip
 曉深侵三開B入	許	及	hyip	xip	qhrip
-莊深侵三開入	阻	立	tsryip	tsrip	
+莊深侵三開入	阻	立	tsryip	tsrip	crip
 影深侵三開B入	於	汲	qyip	'ip	qrip
 徹深侵三開入	丑	入	trhip	trhip	thrip
 云深侵三開入	爲	立	yip	hip	xrip
