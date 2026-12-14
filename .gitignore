@@ -13,4 +13,4 @@ app/build/
 app/release/
 .tmp_db/
 local.properties
-key.jks
+*.jks
