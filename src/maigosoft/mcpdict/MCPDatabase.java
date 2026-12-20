@@ -3,6 +3,7 @@ package maigosoft.mcpdict;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
+import java.util.Set;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -67,6 +68,7 @@ public class MCPDatabase extends SQLiteAssetHelper {
         boolean allowVariants = sp.getBoolean(r.getString(R.string.pref_key_allow_variants), true);
         boolean toneInsensitive = sp.getBoolean(r.getString(R.string.pref_key_tone_insensitive), false);
         int cantoneseSystem = sp.getInt(r.getString(R.string.pref_key_cantonese_romanization), 0);
+        int style = sp.getInt(r.getString(R.string.pref_key_middle_chinese_display), Orthography.MiddleChinese.QIEYUN);
 
         // Split the input string into keywords and canonicalize them
         List<String> keywords = new ArrayList<String>();
@@ -125,16 +127,39 @@ public class MCPDatabase extends SQLiteAssetHelper {
                 if (token.equals("")) continue;
                 token = token.toLowerCase(Locale.US);
                 // Canonicalization
-                switch (mode) {
-                    case SEARCH_AS_MC: token = Orthography.MiddleChinese.canonicalize(token); break;
-                    case SEARCH_AS_PU: token = Orthography.Mandarin.canonicalize(token); break;
-                    case SEARCH_AS_CT: token = Orthography.Cantonese.canonicalize(token, cantoneseSystem); break;
-                    case SEARCH_AS_SH: token = Orthography.Shanghai.canonicalize(token); break;
-                    case SEARCH_AS_MN: token = Orthography.Minnan.canonicalize(token); break;
-                    case SEARCH_AS_KR: token = Orthography.Korean.canonicalize(token); break;
-                    case SEARCH_AS_VN: token = Orthography.Vietnamese.canonicalize(token); break;
-                    case SEARCH_AS_JP_GO: case SEARCH_AS_JP_KAN: case SEARCH_AS_JP_ANY:
-                                       token = Orthography.Japanese.canonicalize(token); break;
+                if (mode == SEARCH_AS_MC) {
+                    Set<String> canonicalPinyins =
+                            Orthography.MiddleChinese.canonicalize(token, style);
+
+                    for (String pinyin : canonicalPinyins) {
+                        if (toneInsensitive) {
+                            List<String> allTones =
+                                    Orthography.MiddleChinese.getAllTones(pinyin);
+
+                            if (allTones != null) {
+                                keywords.addAll(allTones);
+                            }
+                            else {
+                                keywords.add(pinyin);
+                            }
+                        }
+                        else {
+                            keywords.add(pinyin);
+                        }
+                    }
+
+                    continue;
+                } else {
+                    switch (mode) {
+                        case SEARCH_AS_PU: token = Orthography.Mandarin.canonicalize(token); break;
+                        case SEARCH_AS_CT: token = Orthography.Cantonese.canonicalize(token, cantoneseSystem); break;
+                        case SEARCH_AS_SH: token = Orthography.Shanghai.canonicalize(token); break;
+                        case SEARCH_AS_MN: token = Orthography.Minnan.canonicalize(token); break;
+                        case SEARCH_AS_KR: token = Orthography.Korean.canonicalize(token); break;
+                        case SEARCH_AS_VN: token = Orthography.Vietnamese.canonicalize(token); break;
+                        case SEARCH_AS_JP_GO: case SEARCH_AS_JP_KAN: case SEARCH_AS_JP_ANY:
+                            token = Orthography.Japanese.canonicalize(token); break;
+                    }
                 }
                 if (token == null) continue;
                 List<String> allTones = null;

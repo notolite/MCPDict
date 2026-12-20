@@ -9,7 +9,8 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-
+import java.util.Set;
+import java.util.HashSet;
 import android.content.res.Resources;
 
 public class Orthography {
@@ -44,7 +45,6 @@ public class Orthography {
             }
         }
     }
-
     public static class MiddleChinese {
         public static final int POLYHEDRON = 0;
         public static final int QIEYUN = 1;
@@ -57,10 +57,59 @@ public class Orthography {
         private static Map<String, String> mapTongx = new HashMap<String, String>();// 等
         private static Map<String, String> mapHo = new HashMap<String, String>();   // 呼
         public static Map<String, Map<String, String>> mapInfos = new HashMap<String, Map<String, String>>();
+        private static Map<String, Set<String>> mapQieyunToMC = new HashMap<>();
+        private static Map<String, Set<String>> mapBaxterToMC = new HashMap<>();
+        private static Map<String, Set<String>> mapZyengioToMC = new HashMap<>();
 
-        public static String canonicalize(String s) {
-            // Replace apostrophes with zeros to make SQLite FTS happy
-            return s.replace('\'', '0');
+
+        public static Set<String> canonicalize(String s, int style) {
+            Set<String> result = new HashSet<String>();
+
+            if (s == null || s.length() == 0) return result;
+
+            switch (style) {
+                case POLYHEDRON:
+                    result.add(s.replace('\'', '0'));
+                    break;
+
+                case QIEYUN:
+                    if (mapQieyunToMC.containsKey(s)) {
+                        result.addAll(mapQieyunToMC.get(s));
+                    }
+                    break;
+
+                case BAXTER:
+                    if (mapBaxterToMC.containsKey(s)) {
+                        result.addAll(mapBaxterToMC.get(s));
+                    }
+                    break;
+
+                case ZYENGIO:
+                    if (mapZyengioToMC.containsKey(s)) {
+                        result.addAll(mapZyengioToMC.get(s));
+                    }
+                    break;
+
+                default:
+                    result.add(s);
+                    break;
+            }
+            return result;
+        }
+
+        private static void addMapping(
+                Map<String, Set<String>> map, String key, String value) {
+            if (key == null || key.length() == 0 ||
+                    value == null || value.length() == 0) {
+                return;
+            }
+
+            Set<String> values = map.get(key);
+            if (values == null) {
+                values = new HashSet<String>();
+                map.put(key, values);
+            }
+            values.add(value);
         }
 
         public static String display(String s) {
@@ -996,21 +1045,38 @@ public class Orthography {
             // Middle Chinese: Pinyin systems
             inputStream = resources.openRawResource(R.raw.orthography_mc_syllable_info);
             reader = new BufferedReader(new InputStreamReader(inputStream));
+
             String[] pinyinHeaders = null;
+
             while ((line = reader.readLine()) != null) {
                 if (line.equals("") || line.charAt(0) == '#') continue;
+
                 fields = line.split("\t");
+
                 if (pinyinHeaders == null) {
                     pinyinHeaders = fields;
                     continue;
                 }
-                if (fields.length == 0 || MiddleChinese.mapInfos.containsKey(fields[0])) continue;
+
+                if (fields.length == 0) continue;
+
                 Map<String, String> row = new HashMap<String, String>();
+
                 for (int i = 1; i < pinyinHeaders.length && i < fields.length; i++) {
                     row.put(pinyinHeaders[i], fields[i]);
                 }
-                MiddleChinese.mapInfos.put(fields[0], row);
+
+                String mc = row.get("中古拼音");
+
+                MiddleChinese.addMapping(MiddleChinese.mapQieyunToMC, row.get("切韻拼音"), mc);
+                MiddleChinese.addMapping(MiddleChinese.mapBaxterToMC, row.get("白一平拼音"), mc);
+                MiddleChinese.addMapping(MiddleChinese.mapZyengioToMC, row.get("隋語拼音"), mc);
+
+                if (!MiddleChinese.mapInfos.containsKey(fields[0])) {
+                    MiddleChinese.mapInfos.put(fields[0], row);
+                }
             }
+
             reader.close();
 
             // Mandarin: Pinyin
